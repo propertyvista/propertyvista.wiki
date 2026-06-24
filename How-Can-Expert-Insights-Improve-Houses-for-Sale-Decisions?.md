@@ -32,7 +32,9 @@ Leveraging expert insights can greatly enhance decision-making when exploring **
 
 ## Property Vista Pty Ltd.
 Suite 208/11 Solent Cct,
+
 Norwest NSW 2153, Australia
+
 02 9127 1356
 
 ![houses for sale NSW](https://i.ibb.co/Z1WQLzyR/Property-Vista-GMB.png)
