@@ -56,7 +56,9 @@ A property journey includes many steps, from identifying needs and researching o
 
 ## Property Vista Pty Ltd.
 Suite 208/11 Solent Cct,
+
 Norwest NSW 2153, Australia
+
 02 9127 1356
 
 ![real estate nsw](https://i.ibb.co/RpqKKQfb/Property-Vista-GMB.png)
