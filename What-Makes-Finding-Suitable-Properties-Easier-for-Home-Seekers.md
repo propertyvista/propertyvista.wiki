@@ -42,7 +42,9 @@ Finding a suitable home becomes easier when home seekers approach the process wi
 
 ## Property Vista Pty Ltd.
 Unit 208/11 Solent Cct,
+
 Norwest NSW 2153, Australia
+
 02 9127 1356
 
 ![properties NSW](https://i.ibb.co/GfsW3q94/PROPERTY-VISTA-GMB.png)
