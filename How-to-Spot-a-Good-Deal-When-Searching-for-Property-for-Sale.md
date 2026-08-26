@@ -40,7 +40,9 @@ Spotting a good deal requires patience, research, and a complete view of the cos
 
 ## Property Vista Pty Ltd.
 Unit 208/11 Solent Cct,
+
 Norwest NSW 2153, Australia
+
 02 9127 1356
 
 ![property for sale NSW](https://i.ibb.co/Q7x8FJ2z/PROPERTY-VISTA-GMB.png)
