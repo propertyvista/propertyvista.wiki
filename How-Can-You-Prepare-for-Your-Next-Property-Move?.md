@@ -1,4 +1,4 @@
-Preparing for a property move requires more than simply browsing properties NSW or searching for properties for sale near me. Whether you are considering buying, selling, renting or moving into a new home, careful preparation can make the process clearer and more manageable. Understanding your finances, defining your priorities and organising important information early can help you approach each stage with greater confidence and fewer unexpected complications.
+Preparing for a property move requires more than simply browsing [properties NSW](https://maps.app.goo.gl/V1AFZJW88Lca1XhL6) or searching for properties for sale near me. Whether you are considering buying, selling, renting or moving into a new home, careful preparation can make the process clearer and more manageable. Understanding your finances, defining your priorities and organising important information early can help you approach each stage with greater confidence and fewer unexpected complications.
 
 <img width="720" height="540" alt="properties NSW" src="https://github.com/user-attachments/assets/07510d12-89c0-4dc9-aa47-0a741d9b8bf8" />
 
@@ -51,11 +51,13 @@ Keep essential items accessible rather than placing everything into storage boxe
 
 ## Final Summary
 
-Preparing for a property move involves financial planning, clear priorities, careful research and practical organisation. Whether you are reviewing properties NSW or comparing properties for sale near me, taking time to understand your needs, budget and plans can support more informed decisions. A structured approach can also make inspections, documentation and the eventual move easier to manage.
+Preparing for a property move involves financial planning, clear priorities, careful research and practical organisation. Whether you are reviewing properties NSW or comparing [properties for sale near me](https://maps.app.goo.gl/V1AFZJW88Lca1XhL6), taking time to understand your needs, budget and plans can support more informed decisions. A structured approach can also make inspections, documentation and the eventual move easier to manage.
 
 ## Property Vista Pty Ltd.
 Unit 208/11 Solent Cct,
+
 Norwest NSW 2153, Australia
+
 02 9127 1356
 
 <img width="720" height="540" alt="properties NSW" src="https://github.com/user-attachments/assets/2947e346-5365-44d1-8899-8f2035a5cc20" />
