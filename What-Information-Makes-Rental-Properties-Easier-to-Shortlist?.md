@@ -43,7 +43,9 @@ The right information can make rental searches clearer, more organised and easie
 
 ## Property Vista Pty Ltd.
 Unit 208/11 Solent Cct,
+
 Norwest NSW 2153, Australia
+
 02 9127 1356
 
 ![rental properties near me](https://i.ibb.co/Fq6358Kc/PROPERTY-VISTA-GMB.jpg)
