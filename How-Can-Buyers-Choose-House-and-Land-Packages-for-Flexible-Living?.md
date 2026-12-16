@@ -44,7 +44,9 @@ Choosing a flexible home means considering how the house and land work together 
 
 ## Property Vista Pty Ltd.
 Unit 208/11 Solent Cct,
+
 Norwest NSW 2153, Australia
+
 02 9127 1356
 
 ![house and land packages Sydney North West](https://i.ibb.co/pBxDBVwv/PROPERTY-VISTA-GMB.jpg)
